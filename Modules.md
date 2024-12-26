@@ -1,4 +1,5 @@
 ## General Options
+*This was automatically generated from the module definitions using ChatGPT, I apologize for any errors, but I was too busy with the code itself to write this out manually.*
 
 ### `int_modules`
 
