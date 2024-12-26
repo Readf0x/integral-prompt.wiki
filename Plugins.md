@@ -3,7 +3,7 @@
 Creating plugins is pretty simple. It's just create a function with the proper syntax and you have a new module.
 
 ## Basic module:
-The function should be named `integral:module:<MODULE NAME>`. If it's passed an argument (`$1`), it needs to output its length, if not, it needs to output the text in ZSH prompt syntax.
+The function should be named `integral:module:<MODULE NAME>`. If it's passed an argument (`$1`), it needs to output its length, if not, it needs to output the text in ZSH prompt syntax. If you want to hide the module (such as when it's not needed), output a length of 0.
 
 Here's an example:
 
