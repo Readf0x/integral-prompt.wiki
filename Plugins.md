@@ -40,3 +40,6 @@ integral:module:dir() {
 }
 ```
 
+# Sourcing a plugin
+If you want to create/distribute a large amount of plugins, it's best to add the path to your plugin file to the `$int_plugins` list. But using this method means your plugin needs to be loaded *before* the normal prompt.
+
